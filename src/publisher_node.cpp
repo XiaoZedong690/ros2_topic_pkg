@@ -18,8 +18,8 @@ int main(int argc, char *argv[])
 
     while (rclcpp::ok())
     {
-        publisher->publish(message);
-        loop_rate.sleep();
+        publisher->publish(message); // 发布消息
+        loop_rate.sleep();           // 睡眠以控制发布频率
     }
 
     rclcpp::shutdown();
